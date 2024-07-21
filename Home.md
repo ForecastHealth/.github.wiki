@@ -8,5 +8,3 @@ We use these models to do analysis in health, which is typically economic evalua
 We use that to make normative guidance about how groups should spend money.
 We present that in reports, charts, dashboards, websites and apps.
 
-## Contact Us
-Please contact us at info@forecasthealth.org
