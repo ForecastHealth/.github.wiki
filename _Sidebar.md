@@ -1,14 +1,18 @@
-### Quick Links
+### Main Navigation
 * [Home](./Home)
-* [Company Overview](./Company-Overview)
-* [Products](./Product-Offerings)
-* [Projects](./Projects)
+* [Projects Overview](./Projects-Overview)
+* [Modeling Standards](./Modeling-Standards)
+* [Contribution Guidelines](./Contribution-Guidelines)
+* [Publications](./Publications)
+* [Code of Conduct](./Code-of-Conduct)
 
-### Key Resources
-* [Employee Handbook](./Employee-Handbook)
-* [Tech Stack](./Technology-Stack)
-* [Brand Guidelines](./Brand-Guidelines)
+### Resources
+* [Testing Guidelines](./Testing-Guidelines)
+* [Documentation Guidelines](./Documentation-Guidelines)
+* [Modeling Handbook](link-to-handbook)
 
 ### External Links
-* [Company Website](https://forecasthealth.org)
-* [Customer Support](info@forecasthealth.org)
+* [Company Website](https://www.yourcompany.com)
+* [Blog](https://blog.yourcompany.com)
+* [ISPOR](https://www.ispor.org)
+* [Health Economics Resource Center](https://www.herc.research.va.gov)
